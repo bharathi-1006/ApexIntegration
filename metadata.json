@@ -1,0 +1,8 @@
+{
+  "name": "APEX HQ",
+  "description": "A platform for crime detection and enhancing women's safety, connecting citizens with law enforcement departments.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
